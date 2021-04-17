@@ -21,6 +21,7 @@ avatar teleport object|[object name] \<distance\>|teleports the avatar to a give
 avatar teleport position|\<x\> \<y\> \<z\>|teleports the avatar to a given position
 avatar update flyingData||invokes the avatar's 'OnUpdateAvatar' function
 BuildInfo||prints build information to console
+check console pass|[password]|compare your password to the stored one
 cls||clears console output
 Cogs load||loads into the 'cogs' minigame
 Cogs unlock||unlocks all levels in the 'cogs' minigame
