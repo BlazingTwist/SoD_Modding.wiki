@@ -23,7 +23,7 @@
 ### Mod UI Keybinds
 |Keys|Description|
 |---|---|
-|`left ctrl` + `left shift` + `K`|Open/Close Console|
+|`left ctrl` + `K`|Open/Close Console|
 |`left ctrl` + `left shift` + `L`|Open/Close the JumpStart Console|
 |`left ctrl` + `left shift` + `1`|Open/Close Mod Menu|
 |`left ctrl` + `1`|Open/Close Info HUD|
